@@ -1,4 +1,4 @@
-
+Kaspersky VPN exclusive Extension: NAT-firewall & obfuscation offers the most advanced Kaspersky VPN extension, with NAT-firewall and obfuscation. Ideal for users who value
 
 
 
